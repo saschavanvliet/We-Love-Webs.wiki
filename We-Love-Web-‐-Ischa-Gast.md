@@ -1,6 +1,8 @@
 Een We Love Web over toegankelijkheid. 
 
-In deze 'We Love Web' zal gastspreker Ischa Gast vertellen over hoe je toegankelijkheid toepast en herkent in het dagelijks leven. 
+In deze 'We Love Web' heeft gastspreker Ischa Gast verteld over hoe je toegankelijkheid toepast en herkent in het dagelijks leven. 
+
+Samenvatting 
 Ischa vertelde zijn verhaal zeer duidelijk. Hij is een 
 
 Zijn focus lag op toegankelijkheid. 
