@@ -1,3 +1,5 @@
+Een We Love Web over het toepassen van frontend & design in de praktijk
+
 Tim Borst vertelde op een vrijdag over zijn carriere binnen het vakgebied van frontend & design. Hij vertelt bijvoorbeeld over hoe hij zijn carriere begon en hij gaf tips over wat het betekent om een goede ondernemer te zijn binnen het werkveld. Hij deelde tevens zijn ervaringen met verschillende bedrijven en mensen. Dit is relevant voor ons als frontenders in spe, doordat wij een beeld krijgen van hoe onze toekomst er uit zou kunnen zien. 
 
 #### Samenvatting presentatie Tim Borst
