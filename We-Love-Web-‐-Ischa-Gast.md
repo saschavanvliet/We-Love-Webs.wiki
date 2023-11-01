@@ -1,6 +1,9 @@
 Een We Love Web over toegankelijkheid. 
 
-Ischa vertelde zijn verhaal zeer duidelijk. Hij is een Zijn focus lag op toegankelijkheid. 
+In deze 'We Love Web' zal gastspreker Ischa Gast vertellen over hoe je toegankelijkheid toepast en herkent in het dagelijks leven. 
+Ischa vertelde zijn verhaal zeer duidelijk. Hij is een 
+
+Zijn focus lag op toegankelijkheid. 
 
 Toegankelijkheid, zicht metro
 Rihanna gebarentaal
