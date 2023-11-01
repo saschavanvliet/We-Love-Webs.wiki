@@ -3,9 +3,9 @@ Een We Love Web over toegankelijkheid.
 In deze 'We Love Web' heeft gastspreker Ischa Gast verteld over hoe je toegankelijkheid toepast en herkent in het dagelijks leven. 
 
 #### Samenvatting presentatie Ischa Gast
-Ischa vertelde zijn verhaal zeer duidelijk. Hij is werkzaam bij Schiphol en hij richt zich vooral op toegankelijkheid. Hij toonde ons bijvoorbeeld meerdere voorbeelden uit het dagelijks leven waar rekening is gehouden met dit onderwerp. Zo liet hij zien dat er een liedje van Rihanna op tv volledig was vertaald in gebarentaal, zodat doven of slechthorenden ook het liedje konden 'beluisteren'. Ook had hij een voorbeeld bij het zicht van een metrostation. Hij vertelde echter ook dat er vaak exclusie plaatsvindt voor mensen die beperkt zijn (en volgens hem is iedereen wel op een bepaalde manier beperkt in iets, want je kan bijvoorbeeld wel een tv show horen in een ideale omgeving maar niet met veel achtergrondgeluid, dus dan ben je afhankelijk van ondertiteling). 
+Ischa vertelde zijn verhaal zeer duidelijk. Hij is werkzaam bij Schiphol en hij richt zich vooral op toegankelijkheid. Hij toonde ons bijvoorbeeld meerdere voorbeelden uit het dagelijks leven waar rekening is gehouden met dit onderwerp. Zo liet hij zien dat er een liedje van Rihanna op tv volledig was vertaald in gebarentaal, zodat doven of slechthorenden ook het liedje konden 'beluisteren'. Ook had hij een voorbeeld bij het zicht van een metrostation. Hij vertelde echter ook dat er vaak exclusie plaatsvindt voor mensen die beperkt zijn (en volgens hem is iedereen wel op een bepaalde manier beperkt in iets, want je kan bijvoorbeeld wel een tv show horen in een ideale omgeving maar niet met veel achtergrondgeluid, dus dan ben je afhankelijk van ondertiteling). Zelfs de meest gebruikte site (Google) is niet volledig toegankelijk, wat best wel dramatisch is. Zo zie je dat er op internationaal gebied niet voldoende wordt gelet op toegankelijkheid. Ook hema's site 
 
-Zijn focus lag op toegankelijkheid. 
+
 
 Toegankelijkheid, zicht metro
 Rihanna gebarentaal
