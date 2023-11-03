@@ -8,3 +8,6 @@ Ischa vertelde zijn verhaal zeer duidelijk. Hij is werkzaam bij Schiphol en hij 
 #### Wat heb ik uit deze presentatie gehaald?
 Ik denk dat ik nu door deze We Love Web samen met de presentatie die ik eerder heb gehad op de HvA van de opleiding CMD een heel goed idee heb van wat toegankelijkheid is en hoe je dit kan herkennen en toepassen in het dagelijks leven. Zelf heb ik hier eigenlijk nooit eerder over nagedacht, omdat ik niet veel mensen ken die een sterke beperking hebben. Het is ook bizar om erachter te komen en je te realiseren hoeveel mensen er wel niet beperkt zijn en hoe weinig hier op internationaal vlak eigenlijk mee wordt gedaan.  
 
+![schiphol-5270039_1280-1](https://github.com/saschavanvliet/We-Love-Webs/assets/144007519/f9d0a3a3-6d29-4e70-b22e-0f278fedcf30)
+
+
