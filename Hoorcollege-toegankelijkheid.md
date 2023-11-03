@@ -1,0 +1,1 @@
+Wij hebben een hoorcollege gevolgd op de HvA zelf over toegankelijkheid. Het is belangrijk dat wij weten hoe toegankelijkheid in het dagelijks leven geinterpreteerd wordt. Tijdens het hoorcollege zijn er meerdere sprekers aan bod gekomen met een fysieke beperking en op deze manier kan je dus zelf zien hoe er in het dagelijks leven rekening wordt gehouden met toegankelijkheid.
