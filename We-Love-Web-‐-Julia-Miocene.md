@@ -1,24 +1,11 @@
-Denk aan responsiveness.
-In 1996 kwam css uit.
+Julia Miocene vertelde in haar we-love-web over css en zij liet een paar animaties zien die zij gemaakt had. 
 
-Julia Miocene heeft bij ons een presentatie gegeven over CSS animaties.
+In 1996 werd CSS geïntroduceerd, en recentelijk heeft Julia Miocene, een UX Engineer bij Github en een Google Developer Expert die zich al 6 jaar specialiseert in Pure CSS-animaties, een presentatie gegeven over dit onderwerp.
 
-Julia is actief als UX Engineer at Github, Google Developer Expert & Pure CSS animator (voor nu al 6 jaar). Ze is gespecialiseerd in webdesign, maar heeft ook ervaring met mobile design.
+Tijdens haar presentatie deelde ze inzichten over de evolutie van animaties, van de eerste animatie in 1900 tot de eerste CSS-geanimeerde creatie in 1996. Deze historische ontwikkeling inspireerde haar om zich te verdiepen in CSS-animaties.
 
-Ze vertelde over de eerste animatie die in 1900 gemaakt is, en de eerste animatie die met CSS gemaakt is in 1996. Hier zit een lange periode tussen en dit inspireerde haar om hier mee aan de slag te gaan.
+Julia staat bekend om het creëren van boeiende CSS-animaties met alleen HTML en CSS. Haar uitdaging is om steeds meer karakter en levendigheid toe te voegen aan animaties en cartoons.
 
-Ze maakt CSS animaties met alleen HTML en CSS. De uitdaging van haar was om steeds meer karakter te laten bewegen voor de animaties/cartoons.
+Tijdens de presentatie deelde ze diverse animaties, zowel van andere makers als van haarzelf, die ze op CodePen had gemaakt. Haar motivatie? Het leren van nieuwe dingen, het proberen van nieuwe technieken, plezier hebben, burn-out voorkomen, vaardigheden ontwikkelen in verwante gebieden, deel uitmaken van een creatieve gemeenschap en bijdragen aan de vooruitgang van technologie.
 
-Ze heeft voornamelijk veel animaties van verschillende personen en van zichzelf op codepen laten zien en hierover verteld.
-
-Why?
-Learn new things
-Try new things
-Have fun and prevent burn out
-Gain skills in a nearby area
-Find a creative community
-Push technology forward
-Where to start?
-Codepen.io/challenges
-Cssbattle.dev
-[100daysCSS.com](http://100dayscss.com/)
+Voor degenen die geïnteresseerd zijn in het starten met CSS-animaties, raadde ze bronnen aan zoals Codepen.io/challenges, Cssbattle.dev, en 100daysCSS.com.
