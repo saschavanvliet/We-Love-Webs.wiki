@@ -16,3 +16,7 @@ Een ander belangrijk aspect bij design systems is het gebruik van Storybook, waa
 Er wordt gebruik gemaakt van design tokens om consistentie te behouden in huisstijl, algemene aspecten en componenten. Er wordt benadrukt dat design tokens een bron van waarheid zijn voor zowel code als design, en dit wordt ondersteund door Style Dictionary.
 
 Bepaalde aspecten, zoals proprietary (eigendomsrechtelijk) materiaal, zijn uitgesloten van de EUPL-licentie. Er wordt ook aandacht besteed aan het ondersteunen van Right-to-Left-separators en het uitvoeren van visuele regressietests met behulp van Storybook voor ontwikkelaars.
+
+## Wat heb ik uit deze presentatie gehaald?
+
+Ik moet heel eerlijk bekennen dat ik het een erg moeilijk verhaal vond. Yolijn is een erg intelligente vrouw die goed weet waar ze het over heeft. Wellicht als ik mij meer zou verdiepen in haar werk dat ik het interessanter zou vinden. Op dit moment is het voor mij namelijk nog een beetje abracadabra.
