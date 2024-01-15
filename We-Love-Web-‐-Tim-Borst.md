@@ -2,8 +2,8 @@ Een We Love Web over het toepassen van frontend & design in de praktijk
 
 Tim Borst vertelde op een vrijdag over zijn carriere binnen het vakgebied van frontend & design. Hij vertelt bijvoorbeeld over hoe hij zijn carriere begon en hij gaf tips over wat het betekent om een goede ondernemer te zijn binnen het werkveld. Hij deelde tevens zijn ervaringen met verschillende bedrijven en mensen. Dit is relevant voor ons als frontenders in spe, doordat wij een beeld krijgen van hoe onze toekomst er uit zou kunnen zien. 
 
-#### Samenvatting presentatie Tim Borst
+## Samenvatting presentatie Tim Borst
 Tim is een fanatieke frontender met een enorm doorzettingsvermogen. Nadat hij met enige vertraging eindelijk de studie CMD had afgerond op de HvA begon hij zijn eigen bedrijf. Hij huurde een studio in Amsterdam af voor een prikkie en zodoende ging hij met een vriend aan de slag. Ze begonnen dus klein en ze namen elke klus aan, maar uiteindelijk groeide hun bedrijf uit naar verschillende plekken en het aantal werknemers breidde uit. Uiteindelijk gingen ze zelfs werken een bedrijf als Audi. Tim benadrukte dat het altijd belangrijk is om je financien bij te houden en om op tijd de offertes te sturen. Op deze manier liep je niet achter op je eigen werk. In 2019 verliet hij het bedrijf dat hij mede had opgericht om weer zelfstandig aan de slag te gaan. Later bleek dat hij misschien wel een beetje spijt had van deze keuze.
 
-#### Wat heb ik uit deze presentatie gehaald?
+## Wat heb ik uit deze presentatie gehaald?
 Tim vertelde op een overtuigende manier hoe hij is gekomen naar het punt in zijn carriere waar hij nu staat. Ik vind het erg inspirerend om te zien hoe je als eenvoudige net afgestudeerde frontender zonder praktijkervaring, kan uitgroeien tot iemand die een middelgroot bedrijf heeft opgericht met meerdere werknemers en waardevolle klanten. Daarnaast vond ik het prettig dat hij uitlegde dat je dit werk niet altijd alleen hoeft te doen en dat het makkelijk is om samen met anderen aan de slag te gaan om een eindproduct te bewerkstelligen. Door zijn presentatie heb ik een beter beeld van welke opties er zijn voor mij in de toekomst.
