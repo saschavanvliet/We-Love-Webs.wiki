@@ -1,96 +1,16 @@
-Design system
+We hebben op een vrijdag voor de kerstvakantie een we-love-web gevolgd van Yolijn van der Kolk. Yolijn is een product manager bij NL Design System. Yolijn heeft tijdens de we-love-web gesproken over haar werk en allereerst is zij ingegaan op het Design System. Dit systeem omvat componenten die specifiek zijn ontworpen voor ontwikkelaars en ze worden in Figma gemaakt om ze gemakkelijk samen te voegen bij het bouwen van een applicatie.
 
-Componenten voor ontwikkelaars. Deze maak je in figma zodat je het bij elkaar kan zetten voor het maken van een applicatie.
+Het Design System omvat richtlijnen, teksten, en gedeelde inzichten uit gebruikersonderzoek. Er wordt benadrukt om te controleren of aannames correct zijn, mogelijke omissies te identificeren en peer-reviewed te werk te gaan. Het gebruikersonderzoek wordt uitgevoerd via Gebruikersonderzoeken.nl.
+ 
+De patronen zijn goed getest. Deze gebruikerstesten zijn namelijk ook goed onderzocht op toegankelijkheid. Denk aan contrast en kleurenblindheid of mensen die niet goed zijn in scrollen. Er wordt onderzoek gedaan naar wat werkt voor de gebruikers.
 
-Richtlijnen en teksten en micropy. Tekst en taalgebruik.
+Het ideale designsystem omvat ook goede foutmeldingen. Er werd in de presentatie verwezen naar Sanoma learning.design.nl en het ING Design System als voorbeelden van goed ontworpen systemen.
 
-Gedeelde inzichten uit gebruikersonderzoek. Kijk of je wel gelijk hebt. Heb je misschien iets over het hoofd gezien? Peer-reviewed?
+Het NL Design System is een overheidsbreed initiatief met meer dan 600 leden. Het benadrukt de samenwerking tussen overheidsorganisaties, gemeenten zoals Amsterdam en Den Haag, en leveranciers. Het doel is om gezamenlijk aan een designsystem te bouwen. Ze werken met een estafettemodel, waarbij een component of richtlijn een bepaalde status kan hebben totdat deze wordt opgepakt door iemand uit de community.
 
-[Gebruikersonderzoeken.nl](http://gebruikersonderzoeken.nl/)
+Er wordt ook aandacht besteed aan open source en het delen van kennis binnen de community. Het estafettemodel wordt ook toegepast op het gebied van help wanted, community, en het identificeren van kandidaten voor bijvoorbeeld het aanpassen van knoppen op gemeentelijk niveau.
+Een ander belangrijk aspect bij design systems is het gebruik van Storybook, waarin een component binnen een logo kan worden aangepast. De technologiestack omvat CSS-componenten met voorspelbare namen, design tokens in JSON, webcomponents waar mogelijk, framework-componenten waar handig, en documentatie in markdown.
 
-Goed geteste patronen. Deze gebruikerstesten zijn goed onderzocht ook op toegankelijkheid. Denk aan contrast en kleurenblindheid of mensen die niet goed zijn in scrollen. Onderzoek naar wat werkt voor mensen.
+Er wordt gebruik gemaakt van design tokens om consistentie te behouden in huisstijl, algemene aspecten en componenten. Er wordt benadrukt dat design tokens een bron van waarheid zijn voor zowel code als design, en dit wordt ondersteund door Style Dictionary.
 
-—>
-
-Goede foutmeldingen. Ideale wereld voor je designsystem.
-
-Sanoma [learning.design.nl](http://learning.design.nl/)
-
-Ing design system
-
-Bold - alleen bij de Belastingdienst
-
-NL design system - button
-
-Nl design system (de site) - hier vind je meer info over design systems
-
-NL Design System
-
-- Samen met een community bouwen aan een overheidsbreed Design System. Meer dan 600 leden.
-- Samenwerking tussen overheidsorganisaties. Gemeente Amsterdam met den Haag.
-- Samenwerking met leveranciers van overheden
-- Gedeelde ambitie om niet telkens het wiel opnieuw uit de vinden
-- Kernteam
-- Estafette model - een component of richtlijn kan een status hebben. Deze is bijvoorbeeld nodig totdat iemand uit de community hem oppakt. Iemand uit de gemeente den Haag gaat dit bijvoorbeeld oppakken omdat ze het nodig hebben. Dit kan dus een community component worden.
-
-Help wanted
-
->
-
-Community
-
->
-
-Candidate (bijvoorbeeld buttons aanpassen op jouw eigen gemeente ofzo)
-
->
-
-Hall of Fame
-
-In hoeverre kunnen we bepaalde garanties geven. Estafette model hierboven.
-
-Storybook
-
-Een component kan binnen een logo aangepast worden.
-
-We willen ook dat iedereen het kan gebruiken- open source.
-
-Tech-stack (architectuur)
-
-Css componenten met voorspelbare namen
-
-Design tokens in JSON
-
-Webcomponents waar mogelijk
-
-Framework componenten waar handig
-
-Documentatie in markdown
-
-Storybooks met visuele regressie tests
-
-Css met BEM
-
-Voorspelbare namen, uitwisselbaar design. Spreek met zn allen af dat iedereen een eigen vendor prefix heeft (voor class name om clashes te voorkomen).
-
-Design tokens. Iedereen kiest een eigen thema in code en design. Utrecht en Amsterdam hebben een andere huisstijl en dat is goed.
-
-1. Huisstijl tokens.
-- Kleurenpallet
-- Font family
-- Font size
-1. Algemene tokens.
-- Font family voor kopteksten
-- Kleuren voor feedback
-- Kleuren voor interactie
-1. Component tokens.
-- - github
-1. Tokens JASON bestand
-- Een bron van waarheid van code en design
-- Dit wordt ondersteund door style dictionary
-
-Properietary uitgesloten van EUPL licentie
-
-Right-to-left seperator
-
-Storybook voor developers en visuele regressietests
+Bepaalde aspecten, zoals proprietary (eigendomsrechtelijk) materiaal, zijn uitgesloten van de EUPL-licentie. Er wordt ook aandacht besteed aan het ondersteunen van Right-to-Left-separators en het uitvoeren van visuele regressietests met behulp van Storybook voor ontwikkelaars.
