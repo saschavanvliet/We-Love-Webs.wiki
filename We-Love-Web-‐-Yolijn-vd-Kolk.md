@@ -1,5 +1,7 @@
 We hebben op een vrijdag voor de kerstvakantie een we-love-web gevolgd van Yolijn van der Kolk. Yolijn is een product manager bij NL Design System. Yolijn heeft tijdens de we-love-web gesproken over haar werk en allereerst is zij ingegaan op het Design System. Dit systeem omvat componenten die specifiek zijn ontworpen voor ontwikkelaars en ze worden in Figma gemaakt om ze gemakkelijk samen te voegen bij het bouwen van een applicatie.
 
+## Samenvatting presentatie Yolijn
+
 Het Design System omvat richtlijnen, teksten, en gedeelde inzichten uit gebruikersonderzoek. Er wordt benadrukt om te controleren of aannames correct zijn, mogelijke omissies te identificeren en peer-reviewed te werk te gaan. Het gebruikersonderzoek wordt uitgevoerd via Gebruikersonderzoeken.nl.
  
 De patronen zijn goed getest. Deze gebruikerstesten zijn namelijk ook goed onderzocht op toegankelijkheid. Denk aan contrast en kleurenblindheid of mensen die niet goed zijn in scrollen. Er wordt onderzoek gedaan naar wat werkt voor de gebruikers.
