@@ -8,7 +8,7 @@ Ze had recentelijk ook aan een crypto website gewerkt waarbij ze de branding van
 
 In het bedrijfsleven weten vrij weinig mensen af van toegankelijkheid. Dit moet eigenlijk wel zo zijn. Als een website niet voor iedereen toegankelijk is, dan heb je er niks aan. Een website gaat vooral over bruikbaarheid en gaat om de gebruiker.
 
-Toegankelijkheidsrichtlijnen.
+**Toegankelijkheidsrichtlijnen.**
 Focus state voor keyboard gebruikers:
 Niet alle gebruikers bedienen een interface met een muis. Je kunt dan een focus state toevoegen door een :focus-visible te gebruiken.
 
