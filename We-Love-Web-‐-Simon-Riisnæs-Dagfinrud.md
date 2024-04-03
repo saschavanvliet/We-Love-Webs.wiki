@@ -3,4 +3,10 @@ Simon Riisnæs Dagfinrud is een Noorse ontwerper die werkt aan computationeel on
 Tijdens zijn presentatie liet hij zijn werken op een interessante manier zien. Hij begon met het laten zien van het Logo van Noko en dit logo ging telkens tegen de zijkant van het scherm aan wat een cool effect gaf. 
 
 
-Wat mij opviel tijdens de presentatie was dat sommige werken qua kleurtheoretisch aspect niet helemaal toegankelijk waren. Zo zag ik soms rood met groen voorbij komen en sommige effecten waren wel erg 'trippy'. Dit kan wellicht moeilijkheden teweegbrengen voor mensen die hierdoor minder in staat zijn de website te bezoeken. Ik vind het wel gek dat ik dit vond, want je zou denken dat een bedrijf dat zich richt om ontwerpen en websites wel zou letten op het juiste gebruik van de kleuren. Ergens snap ik het ook wel, want je wil ook graag een esthetisch leuke website maken en soms gaat dit dan niet samen met toegankelijkheid van kleuren. 
+Wat mij opviel tijdens de presentatie was dat sommige werken qua kleurtheoretisch aspect niet helemaal toegankelijk waren. Zo zag ik soms rood met groen voorbij komen en sommige effecten waren wel erg 'trippy'. Dit kan wellicht moeilijkheden teweegbrengen voor mensen die hierdoor minder in staat zijn de website te bezoeken. Ik vind het wel gek dat ik dit vond, want je zou denken dat een bedrijf dat zich richt om ontwerpen en websites wel zou letten op het juiste gebruik van de kleuren. Ergens snap ik het ook wel, want je wil ook graag een esthetisch leuke website maken en soms gaat dit dan niet samen met toegankelijkheid van kleuren. Het gebruik van tegengestelde kleuren kan een grappig effect bewerkstelligen, doordat het dus veel contrast geeft. Het valt dan meer op.
+
+
+### Zie hier voorbeelden van de kleuren m.b.t toegankelijkheid
+<img width="368" alt="image" src="https://github.com/saschavanvliet/We-Love-Webs/assets/144007519/375409d1-6384-402c-affc-df7c84616125">
+<img width="344" alt="image" src="https://github.com/saschavanvliet/We-Love-Webs/assets/144007519/10134456-a48a-459e-94a9-161bcd7590da">
+
