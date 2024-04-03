@@ -1,3 +1,6 @@
 Simon Riisnæs Dagfinrud is een Noorse ontwerper die werkt aan computationeel ontwerp, generatieve kunst en identiteiten. Hij is gevestigd in Amsterdam en hij freelancet en hij werkt nu full-time voor Noko. Op Linked-In staat Noko beschreven als een bedrijf dat zich inzet voor deisgndiensten waarbij de nadruk ligt op taal en cultuur.
 
 Tijdens zijn presentatie liet hij zijn werken op een interessante manier zien. Hij begon met het laten zien van het Logo van Noko en dit logo ging telkens tegen de zijkant van het scherm aan wat een cool effect gaf. 
+
+
+Wat mij opviel tijdens de presentatie was dat sommige werken qua kleurtheoretisch aspect niet helemaal toegankelijk waren. Zo zag ik soms rood met groen voorbij komen en sommige effecten waren wel erg 'trippy'. Dit kan wellicht moeilijkheden teweegbrengen voor mensen die hierdoor minder in staat zijn de website te bezoeken. Ik vind het wel gek dat ik dit vond, want je zou denken dat een bedrijf dat zich richt om ontwerpen en websites wel zou letten op het juiste gebruik van de kleuren. Ergens snap ik het ook wel, want je wil ook graag een esthetisch leuke website maken en soms gaat dit dan niet samen met toegankelijkheid van kleuren. 
